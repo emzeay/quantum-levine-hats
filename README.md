@@ -43,6 +43,10 @@ Levine’s hat game originates with Lionel Levine. The strategies build on earli
 
 This project used OpenAI’s Codex for exploration, Lean formalization, and initial drafting. The paper was curated and revised by the author.
 
+## Related work
+
+Yanis Boudali has proposed a [proof of the first Levine hat conjecture](https://doi.org/10.5281/zenodo.25138845). If confirmed, the classical upper bound of $7/20$ establishes a quantum advantage for the strategies presented here at every finite stack size from five onward, as well as for infinite stacks.
+
 ## Attribution and license
 
 Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
