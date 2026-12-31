@@ -43,6 +43,8 @@ Levine’s hat game originates with Lionel Levine. The strategies build on earli
 
 This project used OpenAI’s Codex for exploration, Lean formalization, and initial drafting. The paper was curated and revised by the author.
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
